@@ -431,18 +431,19 @@
         </div>
       </div>
       <div class="program-row">
-        <div><div class="p-name">1–5 Players</div><h3>FutAcademy</h3></div>
-        <div class="p-desc"><p>Individualized coaching in a small-group environment. Every session is tailored to the player's needs following an initial assessment, targeting specific technical or position-specific areas through purposeful, repetitive practice.</p></div>
+        <div><div class="p-name">6 Players · Wednesdays</div><h3>FutMasterclass</h3></div>
+        <div class="p-desc"><p>Weekly master classes for U9–U12 players. Each session takes one real game situation, like playing with your back to goal or creating separation to score, and trains it against live pressure with only six players per group.</p></div>
         <div>
           <div class="p-focus">Focus Areas</div>
           <ul class="p-focus-list">
-            <li>Individualized technical development</li>
-            <li>Decision-making and execution under pressure</li>
-            <li>Ball mastery, first touch, passing &amp; finishing</li>
+            <li>One game situation per week</li>
+            <li>Constant reps in a group of six</li>
+            <li>U9/U10 5–6pm · U11/U12 6–7pm · $25</li>
           </ul>
-          <a href="futacademy.html" class="btn btn-outline btn-sm" style="margin-top:18px;">Learn More &rarr;</a>
+          <a href="futmasterclass.html" class="btn btn-outline btn-sm" style="margin-top:18px;">Learn More &rarr;</a>
         </div>
       </div>
+    </div>
   </div>
 </section>
 
@@ -451,7 +452,7 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">The FUTLAB Ecosystem</span>
-      <h2>Four branches.<br>One mission.</h2>
+      <h2>Three branches.<br>One mission.</h2>
       <p>Select a branch to see what it offers and exactly how to get involved — no scrolling required.</p>
     </div>
   </div>
@@ -496,23 +497,13 @@
   </div>
 </section>
 
-<!-- ================= GEAR CTA ================= -->
-<section class="gear" id="gear">
-  <div class="container reveal">
-    <span class="eyebrow">FutGear</span>
-    <h2>Train in <span class="gold-text">FUTLAB</span> kit,<br>on and off the court.</h2>
-    <p>Club packages, training equipment, and FutLab apparel — available through our Quickplay store.</p>
-    <a href="#contact" class="btn btn-gold">Get in Touch</a>
-  </div>
-</section>
-
 <!-- ================= CONTACT ================= -->
 <section class="contact section-pad" id="contact">
   <div class="container contact-grid">
     <div class="reveal">
       <span class="eyebrow">Book a Session</span>
       <h2>Ready to master<br>your next action?</h2>
-      <p class="lede">Tell us which program you're interested in and we'll follow up to schedule an assessment or reserve a spot.</p>
+      <p class="lede">Tell us which program you're interested in and we'll follow up to reserve a spot.</p>
       <div class="contact-info">
         <div class="contact-info-row">
           <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 6 12 13 2 6"/><path d="M2 6h20v12H2z"/></svg></div>
@@ -540,8 +531,7 @@
         <label for="program">Program of Interest</label>
         <select id="program" name="Program of Interest">
           <option>FutLab Futsal</option>
-          <option>FutAcademy</option>
-          <option>FutGear</option>
+          <option>FutMasterclass</option>
           <option>FutMedia</option>
           <option>Not sure yet</option>
         </select>
@@ -568,11 +558,11 @@
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Programs</h5>
-          <ul><li><a href="futsal.html">FutLab Futsal</a></li><li><a href="futacademy.html">FutAcademy</a></li></ul>
+          <ul><li><a href="futsal.html">FutLab Futsal</a></li><li><a href="futmasterclass.html">FutMasterclass</a></li></ul>
         </div>
         <div class="footer-col">
           <h5>Branches</h5>
-          <ul><li><a href="futmedia.html">FutMedia</a></li><li><a href="futgear.html">FutGear</a></li></ul>
+          <ul><li><a href="futmedia.html">FutMedia</a></li></ul>
         </div>
         <div class="footer-col">
           <h5>Site</h5>
@@ -661,23 +651,14 @@
       ]
     },
     {
-      id: "futacademy", code: "FA", name: "FutAcademy", tag: "Develop", color: "#5a6bc0",
-      lede: "Small-group coaching — 1 to 5 players — designed around each player's goals, position, and areas for growth.",
-      focus: ["Individualized technical development", "Decision-making &amp; execution under pressure", "Ball mastery, first touch, passing &amp; finishing"],
+      id: "futmasterclass", code: "MC", name: "FutMasterclass", tag: "Master", color: "#e0b84a",
+      book: "futmasterclass.html#sessions",
+      lede: "Wednesday master classes for U9–U12 players. One skill, one hour, six players.",
+      focus: ["One game situation per week", "Constant reps in a group of six", "U9/U10 5–6pm · U11/U12 6–7pm"],
       steps: [
-        ["Book an Assessment", "Start with an initial evaluation and a conversation about the player's goals."],
-        ["Get a Development Plan", "Receive a session plan built around specific technical or positional needs."],
-        ["Train Weekly", "Attend recurring 1-on-1 or small-group sessions and track progress."]
-      ]
-    },
-    {
-      id: "futgear", code: "FG", name: "FutGear", tag: "Equip", color: "#9c9754",
-      lede: "Training equipment, club packages, and FutLab apparel — available through our Quickplay store.",
-      focus: ["Equipment through Quickplay", "Club packages", "FutLab apparel &amp; partner products"],
-      steps: [
-        ["Browse the Store", "Shop FutLab apparel and training equipment through Quickplay."],
-        ["Outfit Your Club", "Request a custom club package quote through the contact form."],
-        ["Gear Up", "Receive your order and bring it to your next session."]
+        ["Pick Your Group", "U9/U10 train 5–6pm and U11/U12 train 6–7pm."],
+        ["Book &amp; Pay", "$25 secures your spot. Only 6 per group."],
+        ["Show Up &amp; Train", "One skill, one hour, with constant reps."]
       ]
     },
     {
@@ -748,11 +729,12 @@
       </div>
       <div class="panel-cta">
         <a href="${b.id}.html" class="btn btn-dark btn-sm">Learn More</a>
-        <a href="index.html?program=${encodeURIComponent(b.name)}#contact" class="btn btn-outline-dark btn-sm" data-program="${b.name}">Get Involved</a>
+        <a href="${b.book || 'index.html?program=' + encodeURIComponent(b.name) + '#contact'}" class="btn btn-outline-dark btn-sm" data-program="${b.name}">${b.book ? 'Book a Spot' : 'Get Involved'}</a>
       </div>
     `;
     const cta = panel.querySelector('[data-program]');
     cta.addEventListener('click', (e) => {
+      if (b.book) return;
       const opt = Array.from(programSelect.options).find(o => o.value === b.name);
       if (opt) {
         e.preventDefault();
